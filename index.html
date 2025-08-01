@@ -1,14 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Joke Generator</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Quiz</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h2>Random Joke Generator</h2>
-  <button onclick="getJoke()">Get Joke</button>
-  <p id="joke"></p>
+  <div class="quiz-container">
+    <h1>JavaScript Quiz</h1>
+    <div id="quiz">
+      <p id="question">Loading...</p>
+      <div id="options"></div>
+      <button id="next-btn">Next</button>
+    </div>
+    <div id="result" class="hide"></div>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
